@@ -13,13 +13,34 @@
 
 ## 使用者群組管理命令
 
-### 添加使用者
-
-#建立帳號
+### 添加使用者 前 修改以下設定
 ```bash
-useradd -g sudo USER666
+SHELL=/bin/bash
+SKEL=/etc/skel
 ```
-#刪除帳號
+
+### 建立帳號
+```bash
+sudo useradd -m -G sudo USER666 
+```
+-m (make)
+
+
+建立使用者的家目錄 (/home/USER666)
+
+同時會從 /etc/skel 複製基本設定檔案到新的家目錄
+
+包含：.bashrc、.profile 等檔案
+
+-G sudo (Groups)
+
+將新使用者加入額外的群組
+
+這裡是加入 sudo 群組
+
+如果這裡使用-g 會使該使用者 主要群組與額外群組 都是sudo的情形
+
+### 刪除帳號
 
 userdel 命令可以用來刪除用戶，但是！它默認 只會刪除 /etc/passwd 檔案中的用戶訊息，
 
@@ -38,7 +59,7 @@ tail /etc/passwd
 
 
 
-#改密碼
+### 改密碼
 ```bash
 passwd USER666
 ```
