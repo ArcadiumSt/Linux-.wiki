@@ -19,6 +19,24 @@
 ```bash
 useradd -g sudo USER666
 ```
+#刪除帳號
+
+userdel 命令可以用來刪除用戶，但是！它默認 只會刪除 /etc/passwd 檔案中的用戶訊息，
+
+其他相關的用呼資料都不會刪除（用戶目錄不會刪除）
+如果 要刪除其他用戶資料則需添加 -r 操作
+```bash
+## 查看所有用戶
+tail /etc/passwd
+
+## 刪除 `account_no_options` 用戶
+userdel -r account_no_options
+
+## 再次查看是否被刪除
+tail /etc/passwd
+```
+
+
 
 #改密碼
 ```bash
