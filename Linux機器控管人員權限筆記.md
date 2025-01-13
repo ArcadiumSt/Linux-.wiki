@@ -29,6 +29,15 @@ sudo usermod -aG root USER666
 ```bash
 sudo deluser USER666 root
 ```
+使用此語法時，可能會執行失敗 如果遇到的情形是(may not del ... primary)
+這代表sudo是該會員的主要群組
+需要用下面的方式刪除
+```bash
+sudo usermod -g docker -aG sudo USER666 
+```
+-aG後面需要保留該會員需要的次要群組 如果沒有填寫
+該會員只會剩下docer群組
+
 
 ### 檢查使用者群組
 ```bash
