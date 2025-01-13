@@ -269,8 +269,10 @@ sudo chown root:docker /var/run/docker.sock
 5. 重要系統檔案更改權限時需特別謹慎
 6. 設定權限時應考慮安全性與可用性的平衡
 
-## 相關資源
+## 相關資源 (AI提供)
 - [Linux 使用者和群組管理官方文件](https://www.kernel.org/doc/html/latest/admin-guide/index.html)
 - [Ubuntu 群組管理指南](https://help.ubuntu.com/community/GroupHowto)
 - [Linux 權限管理詳解](https://wiki.archlinux.org/title/File_permissions_and_attributes)
 - [ACL 使用指南](https://wiki.archlinux.org/title/Access_Control_Lists)
+## 相關資源(自整理)
+- [Linux 統整](https://hackmd.io/@AlienHackMd/H1IlqaJW2)
