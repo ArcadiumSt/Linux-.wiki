@@ -13,6 +13,50 @@
 
 ## 使用者群組管理命令
 
+### 添加使用者
+
+#建立帳號
+```bash
+useradd -g sudo USER666
+```
+
+#改密碼
+```bash
+passwd USER666
+```
+此時登入出現錯誤 
+Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+applicable law.
+
+Could not chdir to home directory /home/SbUser36: No such file or directory
+/usr/bin/xauth:  error in locking authority file /home/SbUser36/.Xauthority
+
+是因為沒執行下面的語法
+
+```bash
+SHELL=/bin/bash
+SKEL=/etc/skel
+```
+
+SHELL=/bin/bash
+
+設定新建使用者的預設 shell 為 /bin/bash
+這會影響使用 useradd 建立的新使用者
+bash 是最常用的 shell，提供命令列補完、歷史記錄等功能
+
+SKEL=/etc/skel
+
+指定新使用者家目錄的範本目錄位置
+當建立新使用者時，會將 /etc/skel 目錄下的所有檔案複製到新使用者的家目錄
+
+通常包含：
+.bashrc
+.profile
+.bash_logout
+其他預設設定檔
+
+
+
 ### 添加使用者到群組
 ```bash
 sudo usermod -aG root USER666
