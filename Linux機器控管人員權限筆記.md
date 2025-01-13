@@ -276,3 +276,4 @@ sudo chown root:docker /var/run/docker.sock
 - [ACL 使用指南](https://wiki.archlinux.org/title/Access_Control_Lists)
 ## 相關資源(自整理)
 - [Linux 安全、日誌、用戶與群組權限、文件權限](https://hackmd.io/@AlienHackMd/H1IlqaJW2)
+- [Linux用户管理之usermod、chage、userdel、id命令讲解](https://learnku.com/articles/48381)
