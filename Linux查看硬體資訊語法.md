@@ -101,8 +101,12 @@ df -h
 # 查看目錄大小
 du -sh /path/to/directory
 
-# 查看指定路徑存取位置
+# 查看指定路徑存取位置/var/log
 df -h /var/log
+
+# 查看當前xvd分區
+lsblk | grep xvd
+
 ```
 
 ### 磁碟詳細資訊
