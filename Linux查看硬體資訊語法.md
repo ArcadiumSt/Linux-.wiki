@@ -100,6 +100,9 @@ df -h
 
 # 查看目錄大小
 du -sh /path/to/directory
+
+# 查看指定路徑存取位置
+df -h /var/log
 ```
 
 ### 磁碟詳細資訊
